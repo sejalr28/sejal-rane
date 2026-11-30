@@ -60,8 +60,7 @@ Hard physical limits (impossible values) are kept separate from statistical thre
 - Thresholds were chosen on this pack and checked on synthetic packs; they have not been tuned on other real data.
 - The report wording is generated from issue types; unusual issue types fall back to generic sentences.
 
-## What is incomplete
-See the end of `DECISIONS.md` for what I am least sure about. Not done: automatic correction of drift (excluded instead), rain under-catch before a clogged funnel was cleaned (cannot be quantified from the data).
+
 
 ## Repository layout
 `main.py`, `src/` (loader, validation, anomaly_detection, gps_analysis, flag_generator, maintenance, solar, pipeline, report_generator), `tests/test_checker.py`, `flags.csv`, `report.pdf`, `report.html`, `DECISIONS.md`, `ai_logs/`.
