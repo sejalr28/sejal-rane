@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# optional, only to also write report.pdf (otherwise open report.html and print to PDF):
+# weasyprint>=60
+# for tests:
+# pytest

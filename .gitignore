@@ -1,0 +1,9 @@
+pack_private/
+*.zip
+data/
+gps/
+stations.csv
+maintenance_log.md
+__pycache__/
+.venv/
+.pytest_cache/
